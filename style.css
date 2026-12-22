@@ -275,3 +275,101 @@ nav [data-do=stats]{width:26%}
 .tools .pending{filter:grayscale(1);opacity:.65}
 .rail-dock [data-do=earn]{width:75%}
 @media(prefers-reduced-motion:reduce){.pet-card .earned{animation:none!important}}
+
+/* The two approved paintings are each a pair of tall screens. */
+.sunny .rail-board{background-size:200.25% 120%;background-repeat:no-repeat}
+.river-board{background-image:var(--river);background-position:left top}
+.farm-board{background-image:var(--tree);background-position:right top}
+.sunny .rail-dock{background:linear-gradient(#fff9da,#ffedbb);color:#54281e;border-top:.8cqw solid #ffbd52}
+.sunny .rail-dock small{color:#7b4028}
+.sunny .rail-dock .travel-link{background:linear-gradient(#ffab70,#ee583e 55%,#c73824);text-shadow:0 .4cqw .65cqw #912512}
+.sunny .aqua{font-size:5.25cqw}
+.sunny .spot{color:#4d2516;font-size:4cqw;padding:1.55cqw 2.6cqw}
+.sunny .spot.checked{background:#eaffcf;border-color:#ffc64e}
+.hot-duck{inset:57% 3% 7% 41%}
+.hot-mill{inset:30% 63% 45% 0}
+.hot-farm{inset:33% 0 42% 63%}
+.hot-train{inset:78% 53% 0 0}
+.hot-balloon{inset:16% 26% 67% 30%}
+.pin-balloon{top:32.5%;left:51%}
+.pin-mill{top:53%;left:20%}
+.pin-duck{top:90%;left:72%}
+.sunny .pin-worlds{top:95%;left:23%}
+.pin-farm{top:52%;left:82%}
+.river-love{position:absolute;top:76%;left:79%;translate:-50% -50%;width:11.5%;aspect-ratio:1;display:grid;place-items:center;line-height:1;font-size:8cqw;color:#ff4273;border-radius:50%;background:#fffad9;pointer-events:none}
+.hot-loft{inset:14% 12% 58% 17%}
+.hot-kitchen{inset:42% 6% 33% 10%}
+.hot-paddock{inset:67% 3% 10% 12%}
+.hot-decorate{inset:84% 72% 0 0}
+.sunny .pin-loft{left:52%;top:41%}
+.sunny .pin-kitchen{left:52%;top:65%}
+.sunny .pin-paddock{left:51%;top:90%}
+.sun-count{display:inline-flex;align-items:center;justify-content:center;line-height:1;font-weight:1000;font-size:5cqw;border:.6cqw solid #ffba37;background:#fff3bd;box-shadow:0 .8cqw #bb6b21,0 1.4cqw 2cqw #52250044;color:#793c11;border-radius:6cqw;padding:2cqw 3cqw}
+.farm-board .sun-count,.barn .sun-count{position:absolute;right:2%;top:13%;font-size:4.7cqw}
+.duck-home{position:absolute;left:62%;top:89%;width:16%}
+.duckling{display:block;width:100%;height:auto;filter:drop-shadow(.3cqw .7cqw .5cqw #56261565)}
+.flowers,.garland,.nest{position:absolute;pointer-events:none;filter:drop-shadow(0 .6cqw .45cqw #51242670)}
+.flowers{top:82%;left:1.7%;width:25%;height:auto}
+.garland{top:11.7%;left:12%;width:70%;height:auto;filter:drop-shadow(0 0 1cqw #ffeb65)}
+.nest{top:21%;left:4%;font-size:10cqw;line-height:1}
+.market{background:linear-gradient(#36162a26,#4312299e),var(--tree) right top/200.25% 120%}
+.market .projects{margin-bottom:3cqw}
+.market .projects button{gap:1.5cqw;color:#5d2620;font-weight:1000}
+.market .projects button span{font-size:12cqw}
+.market .projects button small{font-size:3.6cqw}
+.market .projects button[disabled]:not(.picked){opacity:.65}
+.market .link{font-size:4.65cqw}
+.valley-quest{background:var(--river) no-repeat 14% 70%/262% auto}
+.quest-mill{background-position:left 36%}
+.valley-quest b{color:#234351}
+.steps{position:absolute;bottom:6%;left:50%;translate:-50%;display:flex;align-items:center;justify-content:center;gap:4cqw;background:#004862b5;border-radius:12cqw;padding:1.3cqw 3cqw}
+.steps span{width:13cqw;aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(ellipse at 40% 40%,#ceeb70,#82b735);border-radius:50%;color:#185436;font-size:8cqw;box-shadow:inset 0 .6cqw .5cqw #fff9,0 .7cqw #548633}
+.quest-mill .steps span{background:#ffe5a0;box-shadow:0 .7cqw #bd7d19}
+.steps span.passed{border:.6cqw solid #ffec79}
+.steps span svg{width:78%}
+.steps span .duckling{width:113%;translate:-7% -17%}
+.won .valley-quest .duckling{animation:hop .42s ease-out}
+@keyframes hop{0%{transform:translateX(-17cqw)}50%{transform:translate(-9cqw,-7cqw)}100%{transform:none}}
+.valley-quest~.praise{top:24%;background:#fff7d7}
+.pet-card.farm-card,.farm-close{background-image:var(--tree);background-position:var(--crop);background-size:var(--scale);background-repeat:no-repeat}
+.art-loft{--crop:82.5% 16.4%;--scale:376.6% 389.5%}
+.art-kitchen{--crop:76% 43.6%;--scale:339.4% 367.6%}
+.art-paddock{--crop:79.5% 76%;--scale:277.65% 303.5%}
+.farm-close{position:absolute;inset:0 0 31%}
+.barn .room-view{background:#ffefd1}
+.barn .sun-count{top:2.5%}
+.barn h2{position:absolute;left:50%;top:2.6%;translate:-50%;margin:0;padding:1.65cqw 4cqw;border-radius:7cqw;font-size:5.3cqw;color:#60231c;background:#fff4da;box-shadow:0 .7cqw 1cqw #64332d55}
+.barn .love{left:84%;top:38%;z-index:2}
+.workbench{position:absolute;inset:68% 0 0;border-radius:6cqw 6cqw 0 0;box-shadow:0 -1cqw 2cqw #74362435,inset 0 .9cqw #ffdf97;background:repeating-linear-gradient(0deg,#d37738 0 .55cqw,#f4a858 .6cqw,#ffcc85 2cqw,#f6ae66 12cqw);border-top:.8cqw solid #ce702b}
+.ingredients{display:flex;align-items:center;justify-content:center;gap:3.5cqw;margin-top:3.5cqw}
+.ingredients span{font-size:8.2cqw;display:grid;place-items:center;width:13.6cqw;aspect-ratio:1;background:#fff6e3;border:.7cqw solid #ffcf52;border-radius:50%;box-shadow:0 .7cqw #b96332}
+.ingredients .spent{background:#c9ffc7;color:#138563}
+.ingredients .pending{filter:grayscale(.85);opacity:.69}
+.reward-note,.take-item,.trophy,.bowl{position:absolute;top:68%;left:50%;translate:-50% -50%;font-size:17cqw;line-height:1}
+.reward-note{font-size:5.4cqw;color:#56271c;background:#fff5da;padding:3cqw 5cqw;border-radius:8cqw;white-space:nowrap;box-shadow:0 .8cqw #c57239}
+.take-item{width:23cqw;aspect-ratio:1;filter:drop-shadow(0 .8cqw 1cqw #73273577);animation:item-pop .35s ease-out}
+.use-loft.item-0{left:22%}.use-loft.item-1{left:78%}
+.use-kitchen{left:32%}.bowl{left:68%;pointer-events:none}
+@keyframes item-pop{from{transform:translateY(-2cqw) scale(.7)}to{transform:none}}
+.flight{background:linear-gradient(#00416633,#024b6870),var(--river) left top/200.3% 120%}
+.flight .station-card{background:linear-gradient(#fffced,#ffe9bd);color:#592622}
+.sky-trip{height:36cqw;margin:4cqw 0;border-radius:5cqw;overflow:hidden;background:radial-gradient(ellipse at 12% 100%,#fff 0 16%,transparent 17%),radial-gradient(ellipse at 77% 110%,#fff 0 21%,transparent 22%),linear-gradient(#6fceff,#c6f6ff)}
+.sky-trip svg{width:22cqw;height:30cqw;animation:liftoff 1.9s ease-out;translate:9cqw 1cqw}
+@keyframes liftoff{from{transform:translate(-30cqw,26cqw) rotate(-8deg)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){.won .valley-quest .duckling,.sky-trip svg{animation:none}}
+
+.art-paddock .pony-bow{position:absolute;top:25%;left:27%;font-size:11cqw;rotate:-20deg;filter:drop-shadow(.4cqw .6cqw .4cqw #73273588)}
+.barn .take-item{border-radius:50%;background:#fff7e2;border:.85cqw solid #ffc854;box-shadow:inset 0 .45cqw 1.4cqw white,0 1.1cqw #ca6429;font-size:13.6cqw;width:21cqw}
+.barn .use-loft{font-size:16cqw}
+.barn .art-kitchen .love{top:35%}
+.barn .art-paddock .love{top:23%;left:72%;font-size:14cqw}
+.sunny .workbench .trophy{filter:drop-shadow(0 .75cqw .6cqw #5f26084d)}
+.steps .passed:has(.duckling) svg{transform:scaleX(-1)}
+@media(prefers-reduced-motion:no-preference){
+ .trophy,.pony-bow{animation:item-pop .35s ease-out}
+}
+
+.quest-duck b{left:auto;right:3%;translate:none}
+.used-item{position:absolute;left:var(--left);top:89%;translate:-50% -50%;font-size:13cqw;line-height:1;pointer-events:none;animation:deliver .5s ease-in-out both;z-index:3}
+@keyframes deliver{0%{scale:1}50%{scale:1.15;rotate:-20deg}100%{left:var(--to-x);top:var(--to-y);scale:.54;opacity:0}}
+@media(prefers-reduced-motion:reduce){.used-item{display:none}}
