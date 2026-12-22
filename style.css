@@ -480,3 +480,44 @@ nav [data-do=stats]{width:26%}
  .won .quest-art.sky .dragon{animation:hop-sky .6s ease-out}
  @keyframes hop-sky{45%{transform:translateY(-4cqh) rotate(5deg)}}
 }
+
+/* One turquoise action leads through the story. Other choices remain available. */
+.home .front-actions{height:30%;padding:2.4cqh 4cqw 1.5cqh;grid-template-columns:1fr 1fr;grid-template-rows:1.35fr 1fr;gap:1.6cqh 3cqw;background:linear-gradient(transparent,var(--panel) 34%,var(--panel))}
+.home .front-actions button{height:100%;flex-direction:row;gap:1.7cqw;font-size:4.7cqw;border-radius:6cqw;border-width:.75cqw}
+.home .front-actions .aqua{grid-column:span 2;display:grid;grid-template-columns:14% 1fr 14%;padding:0 3cqw;font-size:6.1cqw;border-radius:9cqw;border-width:1cqw;color:white;background:linear-gradient(#2cdfd4,#009b9d 50%,#007b84)}
+.home .front-actions .aqua small{display:block;color:#fff4bb;font-weight:900;font-size:4.4cqw;margin-top:.7cqw}
+.home .aqua svg{width:8cqw;height:8cqw;justify-self:center}
+.home .classic svg{width:5.7cqw;height:5.7cqw}
+.home .model,.home .little{bottom:31%}
+.home .model .doll{width:92%}
+.home .little .dragon{width:88%;margin:auto}
+.home .companions-link{top:52%;left:5%;right:5%}
+.companions-link button{position:relative}
+.companions-link b{position:absolute;bottom:-24%;font-size:3.3cqw;background:#fff9e0;color:#66234f;border:.5cqw solid #ffcd56;border-radius:4cqw;padding:1cqw 1.8cqw;box-shadow:0 .55cqw #9a5522}
+.rail-board .spot.onward,.rail-board .sky-pin.onward span{background:linear-gradient(#00aba9,#006a75);color:white;border-color:#ffe574;box-shadow:0 0 0 .45cqw white,0 1.2cqw #985626,0 1.7cqw 3cqw #1f163977;text-shadow:0 .3cqw .5cqw #003844}
+.rail-board .spot.onward:before,.sky-pin.onward span:before,.rail-actions .aqua:after,.station-card .aqua:after{content:'';display:inline-block;width:1.65cqw;height:1.65cqw;border-top:.85cqw solid #fff9b8;border-right:.85cqw solid #fff9b8;transform:rotate(45deg);margin-right:1.3cqw;vertical-align:middle}
+.sky-pin.onward span:before{margin:-.8cqw 1.9cqw 0 0}
+.rail-actions .aqua:after,.station-card .aqua:after{margin:0 0 0 1cqw;width:2cqw;height:2cqw}
+.rail-actions .aqua{font-size:5.05cqw}
+.map-board.phase-bridge .spot.mission{left:44%;top:58%}
+.map-board.phase-train .spot.mission{left:71%;top:92%}
+.map-board .spot.build{left:19%;top:76%}
+.rail-board .spot.pin-farm{left:80%}
+.rail-board .spot.beacon{left:82%}
+.rail-board .spot.estate{left:78%}
+.rail-board .spot.checked{background:#e8ffef;border-color:#71d19b;color:#1b6453}
+.rail-dock small{line-height:1.15}
+.rail-dock .rail-actions .aqua{white-space:nowrap;line-height:1.05}
+.rail-actions [data-do=earn]{max-width:85%}
+.restart-choice{width:100%;display:block;padding:3.5cqw 4cqw;border-radius:5cqw;background:var(--tint);margin:2.5cqw 0;text-align:left;line-height:1.25}
+.restart-choice strong,.restart-choice span{display:block}
+.restart-choice strong{color:var(--accent);font-size:4.7cqw}
+.restart-choice span{font-size:4cqw;font-weight:750;margin-top:1.3cqw}
+.restart .link{min-height:44px}
+.restart h3{font-size:5.3cqw}
+.restart label{display:block;margin:4cqw 0}
+.restart input{display:block;width:90%;margin:2cqw auto;padding:2cqw;border-radius:3cqw;border:2px solid var(--accent);background:var(--base);color:var(--ink);font:900 max(17px,5cqw) Nunito,system-ui;text-align:center;text-transform:uppercase;user-select:text;-webkit-user-select:text}
+.restart button:disabled{opacity:.5;filter:grayscale(.8)}
+.restart [role=alert]:empty{display:none}
+.restart [role=alert]{font-weight:900;color:var(--accent)}
+.restart .primary{min-height:44px}
