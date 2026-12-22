@@ -889,12 +889,11 @@ nav [data-do=stats]{width:26%}
 .park-island .ride-pin1{height:19%}
 .arcade,.cabinet{color:#4b1546;font-weight:1000}
 .arc-lobby:before{content:'';position:absolute;inset:0;background:#401c6a45;backdrop-filter:blur(.8cqw)}
-.arc-list{position:absolute;inset:12% 4% 3%;display:grid;grid-template-rows:repeat(3,1fr) 9cqh;gap:2cqh}
+.arc-list{position:absolute;inset:12% 4% 3%;display:grid;grid-template:repeat(3,minmax(0,1fr)) 9cqh/repeat(2,minmax(0,1fr));gap:1.6cqh 2.5cqw}
 .arc-row,.mode-tile{background:linear-gradient(#fffdf1,#ffeadc);border:1cqw solid #ffca54;box-shadow:0 .9cqw #a34525,0 1.5cqw 2cqw #46174e66;border-radius:6cqw;overflow:hidden}
-.arc-row{font-size:6.6cqw;text-align:left;gap:3cqw;display:grid;grid-template-columns:44% 1fr 10%;line-height:1.15}
-.arc-row b,.arc-row small{display:block;font-size:4.2cqw;color:#a52a65;line-height:1.2;margin-top:.7cqw}
-.arc-row small{font-size:3.65cqw;color:#67416a;margin-top:1.8cqw;font-weight:850}
-.arc-row svg{width:7cqw;color:#ae326a}
+.arc-row{font-size:5.25cqw;display:grid;grid-template:minmax(0,1fr) auto/100%;gap:1.2cqw;line-height:1.1;padding-bottom:1.6cqw}
+.arc-row b,.arc-row small{display:block;font-size:4cqw;color:#a52a65;line-height:1.2;margin-top:.4cqw}
+.arc-row small{font-size:3.55cqw;color:#67416a;font-weight:850}
 .arc-thumb{display:block;position:relative;width:100%;height:100%;overflow:hidden;background-position:var(--column) center;background-size:301% auto}
 .thumb0{background-image:var(--rails)}
 .thumb1{background-image:var(--cranes);background-position-y:30%}
@@ -902,7 +901,10 @@ nav [data-do=stats]{width:26%}
 .arc-thumb i{position:absolute;left:12%;width:76%;bottom:4%}
 .arc-thumb .wagon{height:93%;top:4%;left:10%;width:80%}
 .arc-thumb .dessert{width:68%;left:33%;bottom:-6%}
-.arc-list .aqua{font-size:5.5cqw}
+.arc-row .arc-thumb :is(.claw-toy,.dessert,.wagon){height:96%;width:auto;left:50%;translate:-50%;bottom:1%}
+.arc-row .arc-thumb .wagon{aspect-ratio:1}
+.arc-row .arc-thumb .dessert{left:69%}
+.arc-list .aqua{grid-column:1/-1;font-size:5.5cqw}
 .arc-list .aqua .claw-toy{width:12cqw}
 .arcade .claw-toy,.cabinet .claw-toy{background-image:var(--arcadeprizes)}
 .mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1cqw;margin:5cqw 0}
@@ -1023,4 +1025,109 @@ nav [data-do=stats]{width:26%}
  @keyframes descend{0%,12%,99%,100%{top:40%}47%,63%{top:145%}}
  @keyframes pinch{0%,44%{transform:rotate(0)}59%,100%{transform:rotate(-14deg)}}
  @keyframes lift{0%,50%{transform:none}63%{transform:translateX(var(--offset))}100%{transform:translate(var(--offset),-21cqh)}}
+}
+
+/* Each answer sits on a painted target. The invisible touch area also covers the object. */
+.thumb3,.flume .ride-scene{background-image:var(--flumes)}
+.thumb4,.dodgem .ride-scene{background-image:var(--dodgems)}
+.thumb5,.maze .ride-scene{background-image:var(--glassmaze)}
+.arc-thumb .rider{left:50%;top:54%;height:92%;width:auto;max-width:95%}
+.rider{display:block;position:absolute;aspect-ratio:1;translate:-50% -50%;background:var(--riders) no-repeat;pointer-events:none;filter:drop-shadow(0 1.4cqw 1cqw #35104455)}
+:is(.flume,.dodgem,.maze) .ride-scene{background-size:303% 100%;--aim:calc(50% + 33% * var(--dir))}
+:is(.flume,.dodgem,.maze) .ride-sum{left:12%;width:76%;top:8.5%;height:10%;font-size:11.5cqw}
+.maze .ride-sum{top:9.2%}
+:is(.flume,.dodgem,.maze) .ride-progress{top:21%;right:auto;left:2%}
+:is(.flume,.dodgem,.maze) .ride-options{inset:0;pointer-events:none}
+:is(.flume,.dodgem,.maze) .ride-option{
+  pointer-events:auto;position:absolute;translate:-50% -50%;width:21%;height:10%;
+  left:50%;top:var(--target-y);font-size:11cqw;letter-spacing:-.4cqw
+}
+:is(.flume,.dodgem,.maze) .ride-option:after{content:'';position:absolute;inset:var(--touch,-20% -20%)}
+:is(.flume,.dodgem,.maze) .choice0{left:var(--left,17%)}
+:is(.flume,.dodgem,.maze) .choice2{left:var(--right,83%)}
+:is(.flume,.dodgem,.maze) .choice1{top:var(--middle,var(--target-y))}
+.ride-scene .rider{left:50%;top:81%;width:74%}
+.flume.edition0{--target-y:85.7%;--left:20%;--right:81%;--touch:-90% -20% -10%}
+.flume.edition0 .rider{top:48%;width:82%}
+.flume.edition1{--target-y:43.7%;--middle:43%;--touch:-10% -25% -106%}
+.flume.edition1 .rider{top:84%;width:85%}
+.flume.edition2{--target-y:37.9%;--middle:35.6%;--left:20%;--right:82%}
+.flume.edition2 .rider{width:60%;top:73%}
+.dodgem.edition0{--target-y:52%;--middle:50.5%;--left:22.5%;--right:81.7%;--touch:-110% -14% -32%}
+.dodgem.edition0 .choice1{left:52.4%}
+.dodgem.edition0 .ride-option{font-size:10cqw}
+.dodgem.edition0 .rider{width:86%;top:82%}
+.dodgem.edition1{--target-y:40.8%;--touch:-12% -25% -125%}
+.dodgem.edition1 .rider{width:104%;top:89%;transform-origin:50% 49%}
+.dodgem.edition2{--target-y:74%;--touch:-40% -18%}
+.dodgem.edition2 .rider{top:43%;width:81%}
+.dodgem.edition2 .ride-option{font-size:15cqw;width:26%;height:14%}
+.maze.edition0{--target-y:61.5%;--middle:61.1%;--touch:-295% -24% -20%}
+.maze.edition0 .rider{width:55%;top:84%}
+.maze.edition1{--target-y:63%;--left:25%;--right:75%}
+.maze.edition1 .ride-option{border-radius:34%;--touch:-20% -8%}
+.maze.edition1 .rider{width:54%;top:84%;--next-y:53%;--next-size:32%}
+.maze.edition1 [data-step="1"] .rider{left:45%;top:53%;width:32%;--next-y:46%;--next-size:26%}
+.maze.edition1 [data-step="2"] .rider{left:45%;top:46%;width:26%;--next-y:40%;--next-size:21%}
+.maze.edition1 [data-step="3"] .rider{left:45%;top:40%;width:21%;--next-y:35%;--next-size:17%}
+.maze.edition2{--target-y:45%;--left:20%;--right:84%;--touch:-30% -18%}
+.maze.edition2 .ride-option:not(.valid,.mistake){color:#fff7d6;text-shadow:0 .45cqw .8cqw #370956,0 0 1cqw #623374;font-size:13cqw}
+.maze.edition2 .rider{width:11%;top:61%;left:52%}
+.arcade[inert] *,.arcade[inert] *:before{animation-play-state:paused!important}
+@media(prefers-reduced-motion:no-preference){
+ .flume .rider{animation:bob-ring 1.4s ease-in-out infinite}
+ @keyframes bob-ring{50%{translate:-50% -52%;rotate:2deg}}
+ .flume.edition0 .success .rider{animation:catch-duck .97s ease-in-out both}
+ @keyframes catch-duck{40%{left:42%;top:58%;rotate:-10deg}85%,100%{left:calc(50% + 28% * var(--dir));top:70%;width:47%;rotate:7deg}}
+ .flume.edition1 .success .rider{animation:dive-pipe .97s ease-in both}
+ @keyframes dive-pipe{
+  54%{top:63%;left:calc(50% + 25% * var(--dir));width:42%;rotate:calc(10deg * var(--dir))}
+  84%{opacity:1;top:54%;left:var(--aim);width:23%}
+  100%{top:53%;left:var(--aim);width:9%;opacity:0}
+ }
+ .flume.edition2 .success .rider{animation:float-jump .95s ease-in-out both}
+ @keyframes float-jump{45%{top:42%;width:52%;rotate:calc(18deg * var(--dir))}80%,100%{top:46%;left:calc(50% + 31% * var(--dir));width:27%}}
+ .flume .success .valid:before{content:'';position:absolute;top:125%;width:120%;height:45%;border:.9cqw solid white;border-radius:50%;animation:splash .35s .64s both}
+ @keyframes splash{from{scale:0}to{scale:1.55;opacity:0}}
+ .dodgem.edition0 .success .rider{animation:bump .95s ease-in-out both}
+ @keyframes bump{
+  45%{width:45%;left:calc(50% + 23% * var(--dir));top:69%;rotate:calc(15deg * var(--dir))}
+  60%{width:36%;left:calc(51% + 30% * var(--dir));top:64%}
+  100%{width:45%;left:calc(50% + 27% * var(--dir));top:73%}
+ }
+ .dodgem.edition1 .success .rider{animation:steer .94s ease-in-out both}
+ .dodgem.edition1 .success:before{content:'';position:absolute;inset:0;background:inherit;clip-path:inset(23% 0 0);mask-image:linear-gradient(transparent 23%,black 31%);animation:drive-gate .98s ease-in both}
+ .dodgem.edition1 .success .ride-options{animation:pass-gate .45s .31s both}
+ @keyframes pass-gate{to{opacity:0}}
+ @keyframes steer{50%{rotate:calc(48deg * var(--dir));top:86%}100%{top:97%}}
+ @keyframes drive-gate{to{background-size:900% 294%;background-position:calc(50% + 12.35% * var(--dir)) 50%}}
+ /* Reflect the empty strip of floor above the popped balloon. */
+ .dodgem.edition2 .success:before{
+  content:'';position:absolute;bottom:0;left:var(--aim);translate:-50% 0;width:33.3%;height:37%;
+  background:var(--dodgems) calc(96% + 3.9% * var(--dir)) 53% / 910% 500%;
+  mask-image:linear-gradient(90deg,transparent,black 3% 97%,transparent);transform:scaleY(-1);animation:pop-balloon .21s .56s both
+ }
+ @keyframes pop-balloon{from{clip-path:circle(0% at 50% 68%)}to{clip-path:circle(80% at 50% 68%)}}
+ .dodgem.edition2 .success .valid{animation:pop-number .19s .54s forwards}
+ @keyframes pop-number{to{color:transparent;text-shadow:none;background:none;box-shadow:none}}
+ .dodgem.edition2 .success .rider{animation:hit-balloon .94s ease-in-out both}
+ @keyframes hit-balloon{65%,100%{top:61%;left:calc(50% + 25% * var(--dir));width:53%;rotate:calc(12deg * var(--dir))}}
+ .dodgem .success .valid:before{content:'';position:absolute;width:135%;aspect-ratio:1;background:var(--riders) 100% 100% / 300% 290%;animation:bumper-star .44s .53s both}
+ @keyframes bumper-star{0%{scale:0}55%{scale:1.7}100%{scale:1.9;opacity:0}}
+ .maze.edition0 .success .valid:before{content:'';position:absolute;width:140%;height:388%;bottom:-10%;border-radius:50%;background:radial-gradient(ellipse,#fffef2 30%,#ffea82 65%,#ffa536);box-shadow:0 0 4cqw #fff6aa;animation:open-mirror .46s .15s both}
+ @keyframes open-mirror{from{scale:0 1}}
+ .maze.edition0 .success .rider{animation:mirror-step 1s ease-in-out both;z-index:2}
+ @keyframes mirror-step{60%{left:var(--aim);top:65%;width:35%}100%{left:var(--aim);top:50%;width:23%;opacity:0}}
+ .maze.edition1 .success .rider{animation:follow-path 1s ease-in-out both;z-index:2}
+ .maze.edition1 [data-step="0"].success .rider{animation-name:first-tile}
+ @keyframes first-tile{
+  45%{left:calc(50% + 24% * var(--dir));top:57%;width:34%}
+  100%{left:45%;top:53%;width:32%}
+ }
+ @keyframes follow-path{
+  33%{rotate:-6deg}66%{rotate:6deg}
+  100%{left:45%;top:var(--next-y);width:var(--next-size)}
+ }
+ .maze.edition2 .success .rider{animation:send-light .95s ease-in-out both;z-index:2}
+ @keyframes send-light{45%{top:45%;left:var(--aim);width:25%}85%,100%{left:55%;top:31%;width:32%}}
 }
