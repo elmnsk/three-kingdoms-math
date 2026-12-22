@@ -169,7 +169,7 @@ nav [data-do=stats]{width:26%}
 .rail-dock{height:20%;background:radial-gradient(ellipse at top,#2b3c87,#101539 95%);border-top:.55cqw solid #edb45c;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.16;gap:.5cqh;padding-bottom:1cqh}
 .rail-dock strong{font-size:5.45cqw;font-weight:1000}
 .rail-dock small{font-size:4.05cqw;font-weight:750;color:#e5e9ff}
-.rail-actions,.tools,.play-dots{display:flex;width:94%;gap:3cqw;align-items:stretch;justify-content:center;height:8cqh;margin-top:.7cqh}
+.rail-actions,.tools{display:flex;width:94%;gap:3cqw;align-items:stretch;justify-content:center;height:8cqh;margin-top:.7cqh}
 .rail-actions .aqua{width:58%}
 .travel-link{flex:1;font-size:4.45cqw;border-width:.7cqw}
 .rail-back,.route-icon,.room-back{position:absolute;left:2%;top:1%;width:17%;aspect-ratio:1;border-radius:50%;z-index:3}
@@ -207,8 +207,8 @@ nav [data-do=stats]{width:26%}
 .projects button{flex:1;flex-direction:column;background:#fff9ef;padding:2cqw 0 3cqw;border-radius:4cqw;font-size:4cqw}
 .projects svg{width:22cqw;height:22cqw}
 .picked{outline:1cqw solid #00c3ad}
-.heart-row,.play-dots{font-size:10cqw;line-height:1;color:#ac917e;display:flex;justify-content:center;gap:3cqw}
-.filled,.play-dots .lit{color:#ff4375;text-shadow:0 .6cqw #c42261}
+.heart-row{font-size:10cqw;line-height:1;color:#ac917e;display:flex;justify-content:center;gap:3cqw}
+.filled{color:#ff4375;text-shadow:0 .6cqw #c42261}
 .ride{background-position:left top}
 .station-card{width:90%;padding:6cqw 4cqw;border-radius:8cqw;font-size:5.5cqw}
 .trip-title{font-size:7.3cqw;font-weight:1000;margin-bottom:5cqw}
@@ -227,7 +227,6 @@ nav [data-do=stats]{width:26%}
 .tools{gap:1.6cqw;align-items:center}
 .tools span{display:flex;align-items:center;gap:1cqw;border-radius:4cqw;padding:2.5cqw 1.5cqw;background:#2c3871;font-size:3.8cqw;color:#cdd4f8}
 .tools .using{background:#ffde84;color:#621a4e}
-.play-dots{align-items:center;color:#404d83}
 .wash-zone{position:absolute;inset:14% 0 10%;touch-action:none}
 .wash{position:absolute;translate:-50% -50%;width:15.5cqw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 20%,white 0 5%,#d1ffff8c 9%,#98eeff47 60%,#9ee3ffda);border:.6cqw solid #fff;box-shadow:inset 0 0 2cqw #fff,0 0 1.6cqw #4691d2aa;font-size:7.8cqw;touch-action:none}
 .wash.rubbed{font-size:0;background:none;box-shadow:none;border:0}
@@ -260,3 +259,19 @@ nav [data-do=stats]{width:26%}
 .area.pet-house{inset:56% 0 28% 72%}
 .spot.redecorate{left:79%;top:91%}
 .track{border-block-end:1.9cqw double #906143}
+/* A filled slot buys one action. Checks mark items already used. */
+.prizes{display:flex;align-items:center;justify-content:center;gap:2cqw;line-height:1;padding:1.75cqw 2.4cqw;border-radius:12cqw}
+.room-view .prizes,.pet-card .prizes{position:absolute;bottom:3.3%;left:50%;translate:-50% 0;background:#111b50ec;box-shadow:0 .8cqw 1.8cqw #35123f66;border:.6cqw solid #ffd16c}
+.prizes span{display:grid;place-items:center;width:11cqw;aspect-ratio:1;border-radius:50%;font-size:7.3cqw;background:#fff3ce;border:.65cqw solid #ffca50;box-shadow:0 .55cqw #cc7529}
+.prizes .missing{filter:grayscale(1);opacity:.52;background:#efeefe;border-style:dashed;box-shadow:none}
+.prizes .spent{color:#168b78;background:#caffdf;border-color:#50daab;box-shadow:0 .55cqw #199478}
+.prizes svg{width:7cqw;height:7cqw}
+.pet-card{position:absolute;inset:9% 0 40%;background:var(--room) center 46% / 100% auto no-repeat}
+.pet-card.bath{background-position-y:40%}
+.pet-card .prizes{bottom:7.5%}
+.pet-card:has(~.sheet .right) .earned:last-child,.pet-card:has(~.sheet .right) .earned:has(+.missing){animation:pop-prize .27s ease-out}
+@keyframes pop-prize{from{transform:scale(.7)}60%{transform:scale(1.23)}to{transform:scale(1)}}
+.rail-dock .prizes{margin-top:.7cqh;height:8cqh}
+.tools .pending{filter:grayscale(1);opacity:.65}
+.rail-dock [data-do=earn]{width:75%}
+@media(prefers-reduced-motion:reduce){.pet-card .earned{animation:none!important}}
