@@ -136,3 +136,19 @@ nav [data-do=stats]{width:26%}
 .share #qr{width:min(100%,49cqh)!important;height:auto!important;aspect-ratio:1;display:block;margin:auto;image-rendering:pixelated;background:white;border-radius:3cqw}
 .share p{font-size:clamp(13px,4cqw,18px)}
 .share .link{margin:0;min-height:40px}
+.goal{display:flex;align-items:center;justify-content:center;gap:2.5cqw;min-height:clamp(34px,5.6cqh,56px);background:var(--panel);color:var(--ink);font-weight:900;font-size:4cqw}
+.goal .portrait{width:min(8.7cqw,4.2cqh);box-shadow:0 0 0 .45cqw #ffc857}
+.goal svg{color:#18ab90}
+.target{display:grid;justify-items:center;align-content:center;gap:.45cqh;width:64cqw;white-space:nowrap;line-height:1.04;font-size:min(3.9cqw,2.1cqh);font-weight:950}
+.target .stars svg{width:min(8.8cqw,4.6cqh);height:min(8.8cqw,4.6cqh)}
+.world small{font-size:3.72cqw;line-height:1.22}
+.world .world-goal{font-weight:950;color:var(--accent)}
+.album-goal{margin:-1.6cqw auto 4cqw;font-size:3.9cqw;color:var(--accent);font-weight:900}
+.next-goal{padding:2.6cqw 1cqw;font-size:4.15cqw;font-weight:950;border-radius:4cqw;background:var(--tint)}
+.reward:not(:has(.finish)) .portrait{width:min(40cqw,23cqh)}
+.transfer textarea{width:100%;height:4.2em;user-select:text;-webkit-user-select:text;background:var(--panel);color:var(--ink);border:2px solid var(--tint);border-radius:3cqw;font-size:16px;padding:2cqw;resize:none}
+.transfer button,.transfer-open{width:100%;padding:2cqw;border-radius:4cqw;font-weight:900;min-height:44px;background:var(--tint);margin:1cqw auto}
+.transfer button.confirm{background:var(--ink);color:var(--base)}
+.transfer button[hidden]{display:none}
+.transfer p{font-size:max(14px,4cqw)}
+.transfer .notice{font-weight:900;color:var(--accent)}
