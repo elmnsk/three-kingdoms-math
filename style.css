@@ -373,3 +373,110 @@ nav [data-do=stats]{width:26%}
 .used-item{position:absolute;left:var(--left);top:89%;translate:-50% -50%;font-size:13cqw;line-height:1;pointer-events:none;animation:deliver .5s ease-in-out both;z-index:3}
 @keyframes deliver{0%{scale:1}50%{scale:1.15;rotate:-20deg}100%{left:var(--to-x);top:var(--to-y);scale:.54;opacity:0}}
 @media(prefers-reduced-motion:reduce){.used-item{display:none}}
+
+/* Each original illustration is a sheet. Show one panel at a time. */
+.atlas{width:100%;height:100%}
+.atlas .rail-board{background:var(--trail) left top/300.6% 122% no-repeat}
+.atlas .world,.sky-pin{position:absolute;translate:-50% -50%;width:48%;height:15%;border-radius:8cqw;display:flex;align-items:end;justify-content:center;text-align:center;padding:0;background:none;margin:0}
+.atlas .world+.world:before{display:none}
+.atlas .world span,.sky-pin span,.sky-title,.nameplate,.sky button b{background:#fffaee;color:#642b63;border:.65cqw solid #ffce68;box-shadow:0 .7cqw #b56b38,0 1.4cqw 2cqw #27114955;border-radius:8cqw;padding:1.55cqw 2.6cqw;font-size:4cqw;font-weight:1000;line-height:1.12;white-space:nowrap}
+.atlas .world small{margin:.5cqw 0 0;display:flex;align-items:center;gap:1cqw;font-size:3.4cqw;justify-content:center;font-weight:900;color:#783692}
+.atlas .world.here span{background:#007d84;color:white}
+.atlas .world.here small{color:#ffefb6}
+.atlas .world:disabled{opacity:1}
+.atlas .world:disabled span{background:#2c3164eb;color:#fff;border-color:#ebe4ff;box-shadow:0 .7cqw #55398a}
+.atlas .world:disabled small{color:#ffe899}
+.atlas .rail-actions .dragon,.atlas .rail-actions .tiara{width:10cqw;height:11cqw}
+.sky{position:relative;text-align:center}
+.sky:not(.cover,.quest-art){height:100%}
+.theme0{--room:left;--kingdom:var(--realm0);--light:#fff4e7;--edge:#ffd380;--tone:#922565;--wash:#ffd0dd}
+.theme1{--room:center;--kingdom:var(--realm1);--light:#fff9db;--edge:#ffcf77;--tone:#15584f;--wash:#b6edda}
+.theme2{--room:right;--kingdom:var(--realm2);--light:#fff4da;--edge:#ffd37a;--tone:#372262;--wash:#c2b9ff}
+.sky .rail-board{background:var(--kingdom) left top/200.3% 122.6% no-repeat}
+.sky .rail-board.inside{background-position:right top}
+.sky .rail-dock,.closet{background:radial-gradient(ellipse at top,color-mix(in srgb,var(--tone) 75%,white),var(--tone));background-color:var(--tone);color:var(--light);border-top:.7cqw solid var(--edge)}
+.sky .rail-dock strong{display:flex;justify-content:center;align-items:center;gap:1.5cqw;font-size:5cqw}
+.sky .rail-dock small{color:#fff8e4}
+.sky .rail-dock .tiara{width:10cqw;height:6cqw}
+.sky-pin{height:18%;width:43%}
+.sky-pin span{font-size:4.5cqw;padding:2cqw 4cqw}
+.sky-title{position:absolute;left:50%;top:2.4cqh;translate:-50% 0;margin:0;font-size:5.8cqw;padding:2cqw 4cqw;color:var(--tone);z-index:2}
+.sky-home,.salon,.celebrate,.quest-art.sky{background:var(--salons) var(--room) top/300.5% 100% no-repeat}
+.sky-home,.celebrate{background-size:300.5% 86%;background-color:var(--tone)}
+.doll,.dragon,.skirt,.gown{display:block;position:relative;pointer-events:none}
+.doll{position:absolute;width:52%;aspect-ratio:520/794;left:50%;translate:-50% 0;bottom:25%;filter:drop-shadow(0 1.4cqw 1cqw #3e15396b)}
+.doll .tiara,.doll .wings,.gown{position:absolute}
+.doll .tiara{width:37%;height:auto;left:31.5%;top:-6%;filter:drop-shadow(0 .6cqw .5cqw #65292191)}
+.doll .wings{width:142%;height:auto;top:23%;left:-21%;opacity:.86;filter:drop-shadow(0 0 1.8cqw #ffebce)}
+.gown{inset:0;background:var(--dolls) var(--dx) 53%/295.4% 129% no-repeat}
+.skirt{width:94%;aspect-ratio:1;background:var(--dolls) var(--dx) 77%/313% auto no-repeat;clip-path:polygon(35% 20%,65% 20%,100% 84%,92% 91%,63% 98%,37% 98%,8% 91%,0% 84%)}
+.sprite0{--dx:0%;--bx:left}
+.sprite1{--dx:51.1%;--bx:center}
+.sprite2{--dx:100%;--bx:right}
+.dragon{aspect-ratio:1/1.14;background:var(--buddies) var(--bx) 50%/301% 176% no-repeat;filter:drop-shadow(0 1.1cqw .7cqw #35224165)}
+.companions-link{position:absolute;top:60%;left:3%;right:3%;display:flex;justify-content:space-between;pointer-events:none}
+.companions-link button,.categories button,.hangers button,.others button{pointer-events:auto;background:linear-gradient(#fffdf1,#ffdcf3);color:#773763;box-shadow:0 .8cqw #bc733c,0 1.5cqw 3cqw #41185b50;border:1cqw solid #ffd378;border-radius:50%;width:15cqw;aspect-ratio:1}
+.companions-link .dragon{width:90%}
+.model,.little{position:absolute;display:block;bottom:24%;width:55%;height:60%;left:20%}
+.model .doll{bottom:0;width:100%}
+.little{width:32%;left:auto;right:2%;height:28%}
+.little .dragon{width:100%}
+.sky button b{position:absolute;left:50%;bottom:-1%;translate:-50% 0;font-size:3.9cqw;padding:1.3cqw 2.7cqw}
+.model b{left:25%}
+.salon{position:relative;height:66%}
+.salon .doll{left:54%;width:51%;bottom:19%}
+.salon>.dragon,.quest-art>.dragon{position:absolute;right:1%;width:29%;bottom:6%}
+.categories{position:absolute;left:3%;top:27%;display:grid;gap:3.8cqw}
+.categories button,.hangers button{width:16cqw;background:linear-gradient(var(--light),var(--wash));position:relative;border:.8cqw solid var(--edge)}
+.categories svg,.hangers svg{width:84%;height:auto}
+.categories .active,.hangers .active{border-color:white;box-shadow:0 0 0 1cqw #ffb620,0 0 0 1.8cqw #fffdba,0 1.7cqw 3cqw #25184577;background:#fff2b0}
+.closet{height:34%;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;font-size:5.6cqw;font-weight:1000}
+.hangers,.others,.guests{display:flex;width:100%;align-items:center;justify-content:space-evenly}
+.hangers button{width:min(24cqw,12cqh)}
+.hangers .active svg:last-child{position:absolute;right:-5%;bottom:-3%;width:32%;color:white;background:#009d84;border-radius:50%;border:.5cqw solid white}
+.closet .aqua{width:68%;height:8cqh}
+.friends .rail-dock,.celebrate .rail-dock{position:absolute;inset:auto 0 0}
+.perch,.nameplate,.others,.guests{position:absolute;left:50%;translate:-50% 0}
+.perch{width:60%;height:34%;bottom:59%;display:grid;place-items:end center}
+.perch .dragon{width:69%}
+.perch .age1{width:75%}.perch .age2{width:81%}.perch .age3{width:87%}.perch .age4{width:93%}.perch .age5{width:97%}
+.age5:after{content:'✦';position:absolute;top:0;left:4%;color:#fff9be;font-size:5cqw;text-shadow:0 0 1cqw #fbbc26}
+.nameplate{top:45%;padding:1.5cqw 5cqw;color:var(--tone)}
+.nameplate strong,.nameplate small{display:block;font-size:5.2cqw}
+.nameplate small{font-size:3.9cqw;margin-top:.7cqw}
+.nameplate div{background:#d9e7d5;border-radius:2cqw;overflow:hidden;margin:1cqw 0;height:1.8cqw}
+.nameplate i{display:block;background:#14b79a;height:100%}
+.others{top:59%}
+.others button{width:31cqw;position:relative;background:linear-gradient(#f9ffdc,#a1eecc)}
+.others .dragon{width:90%;margin-top:-17%}
+.others button b{bottom:-12%}
+.celebrate .doll{width:57%;bottom:32%;transform-origin:50% 95%}
+.guests{bottom:21%;justify-content:center}
+.guests .dragon{width:26%;transform-origin:50% 95%}
+.quest-art.sky{position:absolute;background-position:var(--room) 53%;background-size:300.6% 153%}
+.quest-art.sky>.dragon{width:49%;bottom:15%;left:25.5%}
+.quest-art .lights{position:absolute;display:flex;justify-content:center;gap:3cqw;left:0;right:0;bottom:6%;font-size:10cqw;line-height:1}
+.lights span{color:#3c245e;opacity:.65;-webkit-text-stroke:.35cqw white}
+.lights .shine{color:#ffcd32;opacity:1;filter:drop-shadow(0 0 1.3cqw #ffe47a)}
+.dressing[data-stop="2"]{--room:left;--tone:#123764;--wash:#8aeee3}
+.dressing[data-stop="1"]{--room:center;--tone:#a84620;--wash:#ffdda0}
+.dressing[data-stop="2"] .salon,.dressing[data-stop="1"] .salon{background-image:var(--grotto)}
+.friends{background:var(--grotto) right top/300.6% 91% no-repeat}
+.gown.sprite2{clip-path:inset(0 0 0 4.7%)}
+.gown.sprite0{background-position:0.6% 53%}
+.travellers{position:relative;width:44%;height:31cqw;margin:4cqw auto 0}
+.travellers .doll{left:36%;width:51%;bottom:0}
+.travellers .dragon{position:absolute;right:0;width:41%;bottom:1%}
+.sky .rail-board.inside .sky-pin{height:20%}
+.atlas .rail-dock strong{font-size:4.7cqw}
+.gem-reward{display:flex;align-items:center;justify-content:center;gap:2cqw;font-size:4.5cqw;color:var(--accent)}
+.gem-reward .tiara{width:15cqw;height:auto}
+.quest-art.theme0 .shine:nth-child(1){color:#fc708d}
+.quest-art.theme0 .shine:nth-child(3){color:#5ce294}
+.quest-art.theme0 .shine:nth-child(4){color:#70caff}
+.quest-art.theme0 .shine:nth-child(5){color:#be84ff}
+.quest-art.theme1 .shine{color:#ff81b0}
+@media(prefers-reduced-motion:no-preference){
+ .won .quest-art.sky .dragon{animation:hop-sky .6s ease-out}
+ @keyframes hop-sky{45%{transform:translateY(-4cqh) rotate(5deg)}}
+}
