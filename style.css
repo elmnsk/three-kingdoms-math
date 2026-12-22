@@ -132,3 +132,7 @@ nav [data-do=stats]{width:26%}
 .sprint .answers button.miss{opacity:.55;background:var(--tint);border-color:transparent;box-shadow:none;color:var(--ink)}
 .final-score{font-size:min(18cqw,10cqh);font-weight:1000;color:var(--accent);line-height:1.04}
 .revisit{background:var(--tint);border-radius:4cqw;font-size:5cqw;line-height:1.25;padding:2cqw;margin:2cqw 0}
+.share-button{background:var(--ink);color:var(--base);padding:3cqw;border-radius:4cqw;width:100%;min-height:44px;margin:1cqw 0 2cqw;gap:2.5cqw;font-size:4.45cqw}
+.share #qr{width:min(100%,49cqh)!important;height:auto!important;aspect-ratio:1;display:block;margin:auto;image-rendering:pixelated;background:white;border-radius:3cqw}
+.share p{font-size:clamp(13px,4cqw,18px)}
+.share .link{margin:0;min-height:40px}
