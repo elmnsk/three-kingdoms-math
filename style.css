@@ -521,3 +521,64 @@ nav [data-do=stats]{width:26%}
 .restart [role=alert]:empty{display:none}
 .restart [role=alert]{font-weight:900;color:var(--accent)}
 .restart .primary{min-height:44px}
+
+/* Anchors use percentages so the features follow the painted scene on any phone. */
+.expression,.gaze,.wing-part,.spring{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.eye,.glint,.charm,.flying-snack,.ripple,.float-bubble{position:absolute;display:block;translate:-50% -50%;pointer-events:none}
+.lid{position:absolute;inset:0;display:block;clip-path:inset(0 0 100% 0);background:radial-gradient(ellipse closest-side,var(--tone-lid) 77%,transparent 100%)}
+.eye .lid svg{width:100%;height:100%;display:block}
+.glint{width:6.4%;aspect-ratio:1;opacity:0;background:#fffede;clip-path:polygon(50% 0,61% 38%,100% 50%,61% 60%,50% 100%,39% 60%,0 50%,39% 38%)}
+.doll .glint{width:10%}
+.flying-snack,.charm{z-index:3;line-height:1;filter:drop-shadow(0 .55cqw .55cqw #61224b66)}
+.flying-snack{font-size:11cqw;top:68%}
+.charm,.charm svg{width:6cqw;height:6cqw}
+.dragon.rigged{background:none;transform-origin:50% 96%}
+.rigged .wing-part{display:block;background:var(--buddies) var(--bx) 50%/301% 176% no-repeat}
+.rigged:is(.sprite1,.sprite2) .wing-part{left:-6.08%;width:106.08%;background-size:283.76% 176%}
+.rigged.sprite1 .wing-part{background-position:48.45% 50%}
+.pet-me{position:absolute;z-index:1;border-radius:48%}
+.bath .pet-me{inset:30% 26% 48% 24%}
+.kitten .pet-me{inset:29% 24% 42% 23%}
+.stable .pet-me{inset:36% auto 38% 10%;width:40%}
+.stable .pet-me.right-pet{left:52%}
+.salon .pet-me{inset:22% 26% 20% 33%}
+.salon .pat-dragon{inset:58% 1% 6% 71%}
+.friends .perch{border-radius:50%;display:flex;align-items:flex-end;justify-content:center}
+.friends .perch:active{transform:none}
+.salon .categories{z-index:2}
+.cover .expression,.room-view .expression,.farm-close .expression{overflow:hidden}
+@media (prefers-reduced-motion:no-preference){
+ .lid{animation:blink 5.7s var(--blink-delay) infinite}
+ @keyframes blink{0%,45%,50%,93%,98%,100%{clip-path:inset(0 0 100% 0)}47%,48.5%,95%,96%{clip-path:inset(0 0 0% 0)}}
+ .glint{animation:glow-point 4.2s ease-out infinite}
+ @keyframes glow-point{0%,20%,100%{transform:scale(.1) rotate(0deg);opacity:0}10%{transform:scale(1.2) rotate(90deg);opacity:1}}
+ .spring .float-bubble{top:57%;animation:bubble-rise 5.5s ease-in-out infinite}
+ .soap{top:44%;left:62%;width:14%}
+ .float-bubble{aspect-ratio:1;border-radius:50%;border:.35cqw solid #fff9;background:radial-gradient(circle at 30% 20%,white 0% 6%,transparent 13%),linear-gradient(145deg,#fff1fcaa,#d3fcff1c 53%,#82eeff9c);box-shadow:inset 0 -.5cqw .6cqw #ffdfff97}
+ @keyframes bubble-rise{0%{opacity:0;transform:scale(.2)}14%{opacity:1;transform:translate(1cqw,-5cqw)}50%{transform:translate(-3cqw,-22cqw)}83%{opacity:.9;transform:translate(2cqw,-41cqw)}89%,100%{opacity:0;transform:translate(1cqw,-43cqw) scale(1.28)}}
+ .spring .ripple{left:82%;top:58%;width:12%;height:2.4%;border-radius:50%;border:.4cqw solid #e0ffff;animation:wave-out 2.7s infinite}
+ .spring .ripple:last-child{animation-delay:-1.35s}
+ @keyframes wave-out{from{opacity:.85}to{opacity:0;transform:scale(2.1,1.9)}}
+ .doll .wings{transform-origin:50% 58%;animation:fairy-flight 3.9s ease-in-out infinite}
+ @keyframes fairy-flight{0%,38%,75%,100%{transform:perspective(65cqw) rotateX(0deg)}50%,65%{transform:perspective(65cqw) rotateX(-20deg)}58%{transform:perspective(65cqw) rotateX(4deg)}}
+ .rigged .wing-l,.rigged .wing-r{--side:1;animation:flutter 3.9s ease-in-out infinite}
+ .rigged .wing-r{--side:-1}
+ .rigged.sprite1 .wing-part{animation-delay:-1.3s}
+ .rigged.sprite2 .wing-part{animation-delay:-2.3s}
+ @keyframes flutter{
+  0%,35%,76%,100%{transform:none}
+  44%,61%{transform:perspective(50cqw) rotateZ(calc(9deg * var(--side))) rotateY(calc(24deg * var(--side)))}
+  52%,69%{transform:perspective(50cqw) rotateZ(calc(-5deg * var(--side))) rotateY(calc(-12deg * var(--side)))}
+ }
+ .perch .dragon,.salon>.dragon,.little .dragon{animation:peek 7s ease-in-out infinite}
+ @keyframes peek{0%,20%,36%,69%,86%,100%{transform:none}27%{transform:rotate(-4deg)}76%{transform:rotate(5deg)}}
+ .celebrate .wing-part,.won .wing-part{animation-duration:1.55s}
+ .dressing .doll .wings{animation-delay:-1.8s}
+ .task .happy .lid,.task:not(.won) .rigged *,.task:not(.won) .glint{animation:none}
+ [inert] *{animation-play-state:paused!important}
+}
+@media (prefers-reduced-motion:reduce){
+ .gaze,.glint,.lid,.charm,.flying-snack,.used-item{display:none}
+ #app *,#app *:after,#app *:before{animation:none!important;transition:none!important}
+}
+.room .ball,.room .muzzle{z-index:2}
